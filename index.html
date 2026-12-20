@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Auftragsmappe EMA Augenoptik Sommerfeld – GuS LF 9 · BS1 Bayreuth</title>
+<style>
+:root{--schule:#1565c0;--schule-hell:#e3f2fd;--rot:#c62828;--gruen:#2e7d32;--orange:#ef6c00;--ink:#1b1f24;--grau:#5b6470;--linie:#dfe3e8;--hell:#f6f7f9}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Source Sans 3","Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;color:var(--ink);background:#eef1f5}
+header{background:#fff;border-bottom:4px solid var(--schule);padding:14px 26px;display:flex;flex-wrap:wrap;gap:18px;align-items:flex-end;justify-content:space-between}
+header .k{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--schule);font-weight:800}
+header h1{margin:4px 0 0;font-size:26px;line-height:1.15}
+header p{margin:4px 0 0;color:var(--grau);font-size:14px}
+header nav a{font-size:14px;color:var(--schule);font-weight:700;text-decoration:none;margin-right:14px}
+.prog{min-width:250px}.prog small{color:var(--grau);font-size:13px}
+.prog .bar{height:10px;background:#dde3ea;border-radius:99px;overflow:hidden;margin-top:6px}
+.prog .bar i{display:block;height:100%;width:0;background:var(--schule);transition:width .4s}
+.lehrer{display:none;background:#fff8e1;border-bottom:1px solid #ffcc80;padding:8px 26px;font-size:14px}
+body.l1 .lehrer{display:block}
+.wrap{display:grid;grid-template-columns:minmax(260px,.8fr) minmax(0,1.6fr);gap:22px;padding:22px 26px;max-width:1400px;margin:0 auto}
+@media(max-width:900px){.wrap{grid-template-columns:1fr;padding:14px}header{padding:12px 14px}}
+.nav,.panel{background:#fff;border-radius:14px;box-shadow:0 2px 12px rgba(0,0,0,.06)}
+.nav{padding:14px;align-self:start}
+.nav h2{font-size:15px;margin:2px 6px 10px;color:var(--grau);text-transform:uppercase;letter-spacing:.06em}
+.schritt{display:flex;gap:12px;align-items:center;width:100%;text-align:left;border:1px solid var(--linie);background:#fff;border-radius:12px;padding:10px 12px;margin:0 0 8px;cursor:pointer;font:inherit;color:inherit}
+.schritt:hover{border-color:var(--schule)}
+.schritt.sel{border-color:var(--schule);background:var(--schule-hell)}
+.schritt .nr{flex:0 0 38px;height:38px;border-radius:50%;border:3px solid var(--schule);display:flex;align-items:center;justify-content:center;font-weight:800;color:var(--schule)}
+.schritt.done .nr{background:var(--gruen);border-color:var(--gruen);color:#fff}
+.schritt.lock{opacity:.6}.schritt.lock .nr{border-style:dashed;border-color:#9aa3ad;color:#9aa3ad}
+.schritt b{display:block;font-size:15px}.schritt small{color:var(--grau);font-size:12.5px}
+.panel{padding:22px 26px}
+.panel .k{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--schule);font-weight:800}
+.panel h2{margin:4px 0 8px;font-size:24px;line-height:1.2}
+.q{font-style:italic;background:var(--hell);border-left:5px solid var(--schule);padding:10px 12px;border-radius:0 10px 10px 0;margin:10px 0 14px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.chip{font-size:12.5px;font-weight:700;padding:4px 10px;border-radius:99px;background:var(--hell);border:1px solid var(--linie)}
+.chip.p{background:var(--schule);color:#fff;border-color:var(--schule)}
+h3{font-size:14px;margin:18px 0 6px;text-transform:uppercase;letter-spacing:.06em;color:var(--grau)}
+ol.leit{margin:0;padding-left:20px}ol.leit li{margin:6px 0;line-height:1.45}
+ol.leit li em{color:var(--grau);font-style:normal;font-size:13px;font-weight:700;margin-right:4px}
+.mat{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px}
+.mat a{display:flex;gap:8px;align-items:center;text-decoration:none;color:var(--ink);background:var(--hell);border:1px solid var(--linie);border-radius:10px;padding:9px 10px;font-size:14px;font-weight:600}
+.mat a:hover{border-color:var(--schule);background:#fff}
+.mat a b{font-size:11px;color:#fff;background:var(--grau);border-radius:6px;padding:2px 6px}
+.mat a.ab b{background:var(--schule)}.mat a.ts b{background:var(--orange)}.mat a.me b{background:var(--gruen)}
+.mat a .erg{display:block;font-size:11.5px;font-weight:700;color:var(--gruen)}.mat a .erg.offen{color:var(--orange)}
+.sperre{background:#fff8e1;border:1px solid #ffcc80;border-radius:12px;padding:14px 16px;font-size:15px;margin:10px 0}
+.sperre a{font-weight:700;color:var(--schule)}
+.hinweis{font-size:13px;color:var(--grau);margin-top:18px;border-top:1px solid var(--linie);padding-top:10px}
+footer{max-width:1400px;margin:0 auto;padding:0 26px 30px;font-size:12.5px;color:var(--grau)}
+</style>
+</head>
+<body>
+<header>
+ <div>
+  <nav><a href="https://bs1-et.github.io/EIE12/">🏠 EIE 12</a><a href="https://bs1-et.github.io/BS1-Methoden/" target="_blank" rel="noopener">📘 Methoden</a></nav>
+  <div class="k">GuS · LF 9 · Informationselektroniker/-in · Jgst. 12</div>
+  <h1>Auftragsmappe: EMA für Augenoptik Sommerfeld</h1>
+  <p>Kundenauftrag mit Leittext · 5 Lernsituationen · Fichtel Sicherheitstechnik GmbH</p>
+ </div>
+ <div class="prog"><small id="progtext">0 von 5 Tests bestanden</small><div class="bar"><i id="progbar"></i></div></div>
+</header>
+<div class="lehrer">👩‍🏫 <b>Lehrermodus</b>: alle Lernsituationen sind frei. Ausschalten mit <code>?L0</code> an der Adresse.</div>
+<div class="wrap">
+ <aside class="nav"><h2>Leittext-Navigator</h2><div id="schritte"></div></aside>
+ <main class="panel" id="panel"></main>
+</div>
+<footer>Betrieb, Personen und Objekt sind frei erfunden. Bitte gib in Tests nur deinen Vornamen ein – alle Ergebnisse bleiben in deinem Browser. Erstellt für die Staatliche Berufsschule I Bayreuth.</footer>
+<script>
+const PDF=n=>'pdf/'+n+'.pdf', M='https://bs1-et.github.io/BS1-Methoden/#';
+const START={nr:'▶',titel:'Start: Der Auftrag',kurz:'Leitsituation und Eingangscheck',
+ frage:'Fichtel Sicherheitstechnik soll für Augenoptik Sommerfeld eine Einbruchmeldeanlage planen – vom Konzept bis zur Übergabe.',
+ leit:['Lies die Mail des Meisters, die Gesprächsnotiz und das Schreiben der Versicherung.','Mach den Eingangscheck. Er zeigt dir, welchen Lernweg du wählen solltest: mit Erklärung, angeleitet oder selbstgesteuert.','Lege dir die Punktmatrix bereit. Nach jeder Lernsituation schätzt du dich ein.'],
+ mat:[['Leitsituation','010_EMA_Leitsituation_27','me'],['Punktmatrix','091_EMA_Punktmatrix_27','me'],['Hilfekarten H1–H8','090_EMA_Hilfekarten_27','me']],
+ test:['Eingangscheck','012_EMA_Eingangscheck_27']};
+const LS=[
+ {nr:1,titel:'Was braucht die Kundin?',ustd:2,prod:'Anforderungsliste mit Einstufung',phasen:['Informieren','Planen','Entscheiden','Durchführen','Überprüfen'],
+  frage:'Bevor du Melder planst, klärst du, nach welchen Regeln die Anlage gebaut wird und wie sicher sie sein muss.',
+  leit:[['I','Welche Regelwerke gelten für EMA, und wonach richten sich Grad und VdS-Klasse?'],['P','Welche Klasse brauchen Laden und Wohnung? Warum zwei Sicherungsbereiche?'],['D','Welche Anforderungen stellen Kundin und Versicherung – und was folgt daraus für die Planung?'],['Ü','Checkpoint 1: Vergleiche deine Anforderungsliste mit einem anderen Paar.']],
+  mat:[['Arbeitsblatt 1','021_EMA_Arbeitsblatt1_27','ab']],methode:[['Feedback geben','feedback']],test:['Test 1','026_EMA_Test1_27'],lernfit:'EMA – Regeln und Klassen'},
+ {nr:2,titel:'Wo kommen welche Melder hin?',ustd:3,prod:'Melderplan im Grundriss',phasen:['Informieren','Planen','Durchführen','Überprüfen'],
+  frage:'Der Meister will sehen, welche Öffnung wie überwacht wird und wo Zentrale, Bedienung und Sirenen hinkommen.',
+  leit:[['I','Welche Überwachungsarten und Melder gibt es, und wie arbeiten sie?'],['P','Welche Melder braucht jede Öffnung nach Klasse B (Öffnen, Verschluss, Durchstieg)?'],['D','Zeichne den Melderplan: Außenhaut, Fallen und Schwerpunkte, Wertschrank, EMZ, Schalteinrichtung, Signalgeber.'],['Ü','Checkpoint 2: Stückliste zählen und mit einem anderen Paar vergleichen.']],
+  mat:[['Arbeitsblatt 2','031_EMA_Arbeitsblatt2_27','ab']],methode:[['Teamarbeit','teamarbeit']],test:['Test 2','036_EMA_Test2_27'],lernfit:'EMA – Melder und Überwachungsarten'},
+ {nr:3,titel:'Scharf, unscharf, Alarm',ustd:2,prod:'Blockschaltbild und Bedienkonzept',phasen:['Informieren','Planen','Entscheiden','Überprüfen'],
+  frage:'Frau Sommerfeld fragt: „Wie schalte ich das Ding ein? Und was passiert, wenn nachts jemand am Schaufenster ist?“',
+  leit:[['I','Was sind Sicherungsbereich, Meldebereich, Meldergruppe und Überwachungsbereich?'],['P','Wie ist die EMA aufgebaut? Ergänze das Blockschaltbild.'],['E','Welche Meldergruppen sind wann scharf? Welche Schalteinrichtung ist zulässig?'],['Ü','Erkläre deinem Partner in einer Minute das abendliche Scharfschalten.']],
+  mat:[['Arbeitsblatt 3','041_EMA_Arbeitsblatt3_27','ab']],methode:[['Präsentation','praesentation']],test:['Test 3','046_EMA_Test3_27'],lernfit:'EMA – Scharfschaltung und Alarmierung'},
+ {nr:4,titel:'Hält die Anlage durch?',ustd:2,prod:'Akku- und Querschnittsberechnung',phasen:['Informieren','Durchführen','Überprüfen'],
+  frage:'Im Winter fällt öfter der Strom aus. Der Meister will Akku, Leitungen und Netzgerät berechnet haben.',
+  leit:[['I','Welche Energiequellen und Überbrückungszeiten verlangt die EMA?'],['D','Berechne die Akkukapazität und wähle einen Akku.'],['D','Berechne den Querschnitt der Signalgeberleitungen.'],['Ü','Kontrolliere mit der Lösungskarte und berechne den Ladestrom.']],
+  mat:[['Arbeitsblatt 4','051_EMA_Arbeitsblatt4_27','ab']],methode:[['Selbstreflexion','selbstreflexion']],test:['Test 4','056_EMA_Test4_27'],lernfit:'EMA – Energieversorgung'},
+ {nr:5,titel:'Angebot und Übergabe',ustd:3,prod:'Angebot, Übergabegespräch, Abnahmeprotokoll',phasen:['Durchführen','Informieren','Planen','Überprüfen','Schlussfolgern'],
+  frage:'Das Angebot soll bis morgen raus. Nach dem Einbau übergibst du die Anlage und weist Frau Sommerfeld ein.',
+  leit:[['D','Erstelle das Angebot in der Tabellenkalkulation aus deiner Stückliste.'],['I','Was ist der Unterschied zwischen Inspektion und Wartung?'],['P','Was erklärst du der Kundin bei der Einweisung?'],['Ü','Spielt die Übergabe mit Rollenkarten, füllt das Abnahmeprotokoll aus und gebt Feedback.']],
+  mat:[['Arbeitsblatt 5','061_EMA_Arbeitsblatt5_27','ab'],['Rollenkarten und Abnahme','062_EMA_Rollenkarten-Abnahme_27','ab']],methode:[['Feedback geben','feedback'],['Selbstreflexion','selbstreflexion']],test:['Test 5','066_EMA_Test5_27'],lernfit:'EMA – Angebot und Instandhaltung'}
+];
+const PHASE={I:'Informieren',P:'Planen',E:'Entscheiden',D:'Durchführen','Ü':'Überprüfen',S:'Schlussfolgern'};
+// Lehrermodus: ?L1 ein, ?L0 aus (bleibt im Browser gespeichert)
+try{if(/[?&]L1\b/.test(location.search))localStorage.setItem('ema-lehrer','1');if(/[?&]L0\b/.test(location.search))localStorage.removeItem('ema-lehrer')}catch(e){}
+function lehrer(){try{return localStorage.getItem('ema-lehrer')==='1'}catch(e){return /[?&]L1\b/.test(location.search)}}
+function erg(id){try{return JSON.parse(localStorage.getItem('ema-test-'+id)||'null')}catch(e){return null}}
+function bestanden(l){const e=erg(l.test[1]);return !!(e&&e.best>=80)}
+function frei(i){return lehrer()||i===0||bestanden(LS[i-1])}
+let sel=0; try{sel=parseInt(localStorage.getItem('ema-schritt')||'0',10)||0}catch(e){}
+function zeichneNav(){
+ const box=document.getElementById('schritte');box.innerHTML='';
+ const items=[START].concat(LS);
+ items.forEach((l,k)=>{
+  const i=k-1, lock=k>0&&!frei(i), done=k>0&&bestanden(l);
+  const b=document.createElement('button');b.className='schritt'+(k===sel?' sel':'')+(lock?' lock':'')+(done?' done':'');
+  b.innerHTML=`<span class="nr">${done?'✓':lock?'🔒':l.nr}</span><span><b>${k?'LS '+l.nr+': ':''}${l.titel}</b><small>${k?l.ustd+' UStd. · '+l.prod:l.kurz}</small></span>`;
+  b.onclick=()=>{sel=k;try{localStorage.setItem('ema-schritt',String(k))}catch(e){};zeichne()};box.appendChild(b);
+ });
+ const n=LS.filter(bestanden).length;
+ document.getElementById('progtext').textContent=n+' von 5 Tests bestanden';
+ document.getElementById('progbar').style.width=(n/5*100)+'%';
+}
+function matLinks(liste){return liste.map(([t,f,c])=>`<a class="${c}" href="${PDF(f)}" target="_blank" rel="noopener"><b>PDF</b>${t}</a>`).join('')}
+function testLink(t){const e=erg(t[1]);const s=e?`<span class="erg${e.best>=80?'':' offen'}">bestes Ergebnis ${e.best} %${e.best>=80?' ✓':''}</span>`:'';return `<a class="ts" href="tests/${t[1]}.html"><b>Test</b><span>${t[0]}${s}</span></a>`}
+function zeichnePanel(){
+ const p=document.getElementById('panel');
+ if(sel===0){const l=START;
+  p.innerHTML=`<div class="k">Start</div><h2>${l.titel}</h2><div class="q">${l.frage}</div>
+  <h3>So startest du</h3><ol class="leit">${l.leit.map(x=>`<li>${x}</li>`).join('')}</ol>
+  <h3>Material</h3><div class="mat">${matLinks(l.mat)}${testLink(l.test)}</div>
+  <p class="hinweis">LS 1 ist frei. Jede weitere Lernsituation wird frei, sobald du den Test der vorherigen mit mindestens 80 % bestanden hast.</p>`;return}
+ const i=sel-1, l=LS[i];
+ if(!frei(i)){p.innerHTML=`<div class="k">Lernsituation ${l.nr}</div><h2>${l.titel}</h2>
+  <div class="sperre">🔒 Diese Lernsituation ist noch gesperrt. Bestehe zuerst <a href="tests/${LS[i-1].test[1]}.html">${LS[i-1].test[0]}</a> (LS ${LS[i-1].nr}) mit mindestens 80 %.</div>`;return}
+ p.innerHTML=`<div class="k">Lernsituation ${l.nr} · ${l.ustd} UStd.</div><h2>${l.titel}</h2>
+ <div class="chips">${l.phasen.map(x=>`<span class="chip">${x}</span>`).join('')}<span class="chip p">Handlungsprodukt: ${l.prod}</span></div>
+ <div class="q">${l.frage}</div>
+ <h3>Leitfragen</h3><ol class="leit">${l.leit.map(([ph,t])=>`<li><em>${PHASE[ph]}</em>${t}</li>`).join('')}</ol>
+ <h3>Material</h3><div class="mat">${matLinks(l.mat)}<a class="me" href="${PDF('090_EMA_Hilfekarten_27')}" target="_blank" rel="noopener"><b>PDF</b>Hilfekarten</a>${l.methode.map(([t,a])=>`<a class="me" href="${M}${a}" target="_blank" rel="noopener"><b>Methode</b>${t}</a>`).join('')}${testLink(l.test)}</div>
+ <p class="hinweis">Zum Üben: <b>Lernfit GuS</b> – ${l.lernfit}. Nach der Lernsituation: Punktmatrix ausfüllen.</p>`;
+}
+function zeichne(){document.body.classList.toggle('l1',lehrer());zeichneNav();zeichnePanel()}
+zeichne();
+</script>
+</body>
+</html>
