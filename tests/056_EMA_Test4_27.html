@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test LS 4: Hält die Anlage durch? – EMA · BS1 Bayreuth</title>
+<link rel="stylesheet" href="../assets/material.css"><link rel="stylesheet" href="../assets/test.css"></head>
+<body>
+<div class="topbar"><a href="../index.html">← Auftragsmappe</a><span>Einbruchmeldeanlagen · GuS LF 9 · Online-Test</span><button onclick="window.print()">Drucken / PDF</button></div>
+<main class="blatt">
+<div class="kopf"><strong>BS1 BAYREUTH · INFORMATIONSELEKTRONIK</strong><span>Test 4</span></div>
+<h1>Test LS 4: Hält die Anlage durch?</h1>
+<p class="intro">Beantworte alle Fragen und klicke auf „Prüfen“. Du bekommst sofort eine Rückmeldung mit Erklärung. Ab 80 % ist der Test bestanden, dann wird die nächste Lernsituation frei. Du kannst den Test beliebig oft wiederholen.</p>
+<p class="intro"><small>Bitte keine persönlichen Daten außer deinem Vornamen eingeben. Alles bleibt nur in deinem Browser.</small></p>
+<div class="namezeile"><label>Dein Name (für den Ergebnisnachweis): <input id="name" autocomplete="name"></label></div>
+<div id="test"></div>
+<div id="ergebnis" hidden></div>
+<footer class="fuss"><span>LF 9 · Einbruchmeldeanlagen · Test 4 · zu LS 4</span><span>056_EMA_Test4_27</span></footer>
+</main>
+<script>window.TEST={"id": "056_EMA_Test4_27", "ls": 4, "kurz": "Test 4", "weg": false, "fragen": [{"t": "num", "k": "IA1", "q": "Welche Überbrückungszeit gilt für eine EMA der VdS-Klasse A?", "u": "h", "a": 12, "tol": 0, "e": "Klasse A: 12 h. Klasse B und C: 60 h (30 h, wenn Störungen jederzeit erkannt und in 24 h behoben werden)."}, {"t": "sc", "k": "IA1", "q": "Welcher Netzanschluss ist bei EMA bis Grad 3 erlaubt?", "o": ["ein Lichtstromkreis ohne Außenanschlüsse", "nur ein eigener Stromkreis", "eine Steckdose mit Mehrfachstecker", "der Stromkreis der Außenbeleuchtung"], "a": 0, "e": "Bis Grad 3 genügt ein Lichtstromkreis ohne Außenanschlüsse. Grad 4 braucht einen eigenen Stromkreis."}, {"t": "num", "k": "IA3", "q": "EMA Klasse B: Ruhestrom 0,30 A, Sirene 0,60 A (60 s), Blitz 0,30 A (30 min). Welche Akkukapazität ist mindestens nötig?", "u": "Ah · 2 Nachkommastellen", "a": 18.16, "tol": 0.011, "e": "C = 0,30 A · 60 h + 0,60 A · (1/60) h + 0,30 A · 0,5 h = 18,00 Ah + 0,01 Ah + 0,15 Ah = 18,16 Ah"}, {"t": "num", "k": "IA3", "q": "Wie groß ist der erlaubte Spannungsfall bei 3 % von 12 V?", "u": "V · 2 Nachkommastellen", "a": 0.36, "tol": 0.001, "e": "ΔU = 0,03 · 12 V = 0,36 V"}, {"t": "num", "k": "IB2", "q": "Signalgeberleitung: l = 15 m, I = 0,50 A, ΔU = 0,36 V, γ = 56 m/(Ω·mm²). Welcher Mindestquerschnitt ergibt sich?", "u": "mm² · 2 Nachkommastellen", "a": 0.74, "tol": 0.011, "e": "A = 2 · l · I / (γ · ΔU) = 2 · 15 m · 0,50 A / (56 · 0,36) = 0,74 mm²"}, {"t": "num", "k": "IB2", "q": "Ein Akku mit 17 Ah soll in 24 h auf 80 % geladen werden. Wie groß ist der Ladestrom mindestens?", "u": "A · 2 Nachkommastellen", "a": 0.57, "tol": 0.011, "e": "I = 0,8 · 17 Ah / 24 h = 0,57 A"}, {"t": "sc", "k": "IA3", "q": "Eine gemeinsame EMZ versorgt einen Laden (Klasse B) und eine Wohnung (Klasse A). Welche Überbrückungszeit setzt du an?", "o": ["60 h, die strengere Anforderung gilt", "12 h, die Wohnung zählt", "36 h als Mittelwert", "keine, der Akku ist egal"], "a": 0, "e": "Eine Zentrale für beide Bereiche muss die strengere Anforderung (Klasse B) erfüllen."}]};</script>
+<script src="../assets/test.js"></script>
+</body></html>

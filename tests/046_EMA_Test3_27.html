@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test LS 3: Scharf, unscharf, Alarm – EMA · BS1 Bayreuth</title>
+<link rel="stylesheet" href="../assets/material.css"><link rel="stylesheet" href="../assets/test.css"></head>
+<body>
+<div class="topbar"><a href="../index.html">← Auftragsmappe</a><span>Einbruchmeldeanlagen · GuS LF 9 · Online-Test</span><button onclick="window.print()">Drucken / PDF</button></div>
+<main class="blatt">
+<div class="kopf"><strong>BS1 BAYREUTH · INFORMATIONSELEKTRONIK</strong><span>Test 3</span></div>
+<h1>Test LS 3: Scharf, unscharf, Alarm</h1>
+<p class="intro">Beantworte alle Fragen und klicke auf „Prüfen“. Du bekommst sofort eine Rückmeldung mit Erklärung. Ab 80 % ist der Test bestanden, dann wird die nächste Lernsituation frei. Du kannst den Test beliebig oft wiederholen.</p>
+<p class="intro"><small>Bitte keine persönlichen Daten außer deinem Vornamen eingeben. Alles bleibt nur in deinem Browser.</small></p>
+<div class="namezeile"><label>Dein Name (für den Ergebnisnachweis): <input id="name" autocomplete="name"></label></div>
+<div id="test"></div>
+<div id="ergebnis" hidden></div>
+<footer class="fuss"><span>LF 9 · Einbruchmeldeanlagen · Test 3 · zu LS 3</span><span>046_EMA_Test3_27</span></footer>
+</main>
+<script>window.TEST={"id": "046_EMA_Test3_27", "ls": 3, "kurz": "Test 3", "weg": false, "fragen": [{"t": "num", "k": "IA1", "q": "Wie viele Einbruchmelder darf eine Meldergruppe höchstens enthalten?", "u": "Melder", "a": 20, "tol": 0, "e": "Bis zu 20 Melder je Meldergruppe, jede Gruppe mit eigener Anzeige an der EMZ."}, {"t": "sc", "k": "IA2", "q": "Die Wohnung ist nachts intern scharf. Was ist überwacht?", "o": ["nur die Außenhaut (Fenster, Wohnungstür)", "alle Bewegungsmelder und die Außenhaut", "gar nichts", "nur die Sabotagelinie"], "a": 0, "e": "Intern scharf: Außenhaut überwacht, Bewegungsmelder aus, damit man sich in der Wohnung frei bewegen kann."}, {"t": "mc", "k": "IA3", "q": "Wann lässt sich eine EMA scharfschalten (Zwangsläufigkeit)? (mehrere richtig)", "o": ["alle Türen und Fenster geschlossen und verriegelt", "kein Melder ausgelöst", "keine Störung", "immer, auch bei offenem Fenster", "nur wenn die Sirene getestet wurde"], "a": [0, 1, 2], "e": "Scharf nur im Normalzustand. So entstehen keine Falschalarme durch Vergessen."}, {"t": "sc", "k": "IA3", "q": "Welche Schalteinrichtung ist bei VdS-Klasse B zulässig?", "o": ["Chip und Code", "nur ein Zahlencode", "Bedienteil innen mit Ausgangsverzögerung", "Schalter ohne Identifikation"], "a": 0, "e": "Bei Klasse B reicht ein geistiges Merkmal (Code) allein nicht. Chip + Code verknüpft materielles und geistiges Merkmal."}, {"t": "sc", "k": "IA2", "q": "Wo darf eine EMA mit Grad 3 extern scharfgeschaltet werden?", "o": ["nur außerhalb des Sicherungsbereichs", "überall", "nur im Büro neben der Zentrale", "nur per Zeitschaltuhr"], "a": 0, "e": "Grad 3 und 4: Scharfschalten nur von außen. Zeitverzögertes Schalten innen ist nach VdS nicht zulässig."}, {"t": "num", "k": "IA1", "q": "Wie lange darf ein außen montierter akustischer Signalgeber höchstens tönen?", "u": "s", "a": 180, "tol": 0, "e": "Außen höchstens 180 Sekunden, damit keine unzumutbare Ruhestörung entsteht."}, {"t": "sc", "k": "IA2", "q": "Bei einer Wartung wird ein Probealarm ausgelöst, ohne Sirene außen und ohne Leitstelle. Welche Alarmart ist das?", "o": ["Internalarm", "Externalarm", "Fernalarm", "Sabotagealarm"], "a": 0, "e": "Internalarm: keine externen Signalgeber, keine Benachrichtigung nach außen."}, {"t": "num", "k": "IA1", "q": "Spätestens nach wie vielen Sekunden muss eine Unterbrechung der Primärleitung erkannt werden?", "u": "s", "a": 10, "tol": 0, "e": "Abweichungen vom Sollwiderstand müssen spätestens nach 10 s erkannt und als Störung gemeldet werden."}]};</script>
+<script src="../assets/test.js"></script>
+</body></html>
